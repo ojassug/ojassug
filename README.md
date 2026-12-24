@@ -1,3 +1,5 @@
+<p align="center"><img src="./avatar-dots.svg" width="200" height="200" alt="Profile Avatar" /></p>
+
 <div align="center">
 
 <img src="assets/header.svg" width="100%" alt="Header Banner" />
